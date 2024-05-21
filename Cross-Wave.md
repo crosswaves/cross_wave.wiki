@@ -102,6 +102,5 @@ Authentication은 사용자의 인증 정보를 가져오는 비동기 메서드
    - 답변 생성 관련 메서드 수정
    - 테스트 및 반영 결과 : 보다 사람과 비슷한 답변 획득
 
----
-## [파일별 코드 설명](https://github.com/crosswaves/cross_wave/wiki/%ED%8C%8C%EC%9D%BC%EB%B3%84-%EC%BD%94%EB%93%9C-%EC%84%A4%EB%AA%85)
+### [파일별 코드 설명](https://github.com/crosswaves/cross_wave/wiki/%ED%8C%8C%EC%9D%BC%EB%B3%84-%EC%BD%94%EB%93%9C-%EC%84%A4%EB%AA%85)
 
